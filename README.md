@@ -1,0 +1,118 @@
+<div align="center">
+
+<sub>✦ &nbsp; ❦ &nbsp; ✦ &nbsp; ❦ &nbsp; ✦ &nbsp; ❦ &nbsp; ✦ &nbsp; ❦ &nbsp; ✦</sub>
+
+<h1>𝔖𝔱𝔬𝔯𝔶𝔟𝔬𝔬𝔨 𝔖𝔱𝔢𝔭𝔰</h1>
+
+<i>being a true & faithful account of</i><br>
+<b>THE WONDERFUL WIZARD OF OZ</b><br>
+<i>as walked, one step at a time, by your own two feet</i>
+
+<br>
+
+🟦 &nbsp; 🟩 &nbsp; 🟨 &nbsp; 🟩 &nbsp; 🟥
+
+<br>
+
+[![Latest release](https://img.shields.io/github/v/release/alpine-vortex/storybook-steps?style=for-the-badge&label=the%20latest%20edition&color=2f6b47&labelColor=f2c84b)](https://github.com/alpine-vortex/storybook-steps/releases/latest)
+&nbsp;
+![Android 9 and up](https://img.shields.io/badge/android-9%2B-2f6b47?style=for-the-badge&labelColor=f2c84b)
+
+<sub>✦ &nbsp; ❦ &nbsp; ✦ &nbsp; ❦ &nbsp; ✦ &nbsp; ❦ &nbsp; ✦ &nbsp; ❦ &nbsp; ✦</sub>
+
+</div>
+
+> *Dorothy lived in the midst of the great Kansas prairies, with Uncle Henry, who was a farmer, and Aunt Em, who was the farmer's wife.*
+>
+> <sub>— L. Frank Baum, 1900</sub>
+
+<br>
+
+## ❦ &nbsp; A Proclamation
+
+**Hear ye, travellers of the gray prairie!** A cyclone has set your house down in a strange and beautiful country, and the only way home lies down a long road of yellow brick.
+
+Every step you take in this world carries Dorothy one step further in that one. Walk to the shop and she crosses a Munchkin cornfield. Walk the dog and she reaches the edge of the Great Forest. Have a lazy Sunday, and she waits patiently by the roadside, silver shoes and all, until you set out again.
+
+The road is **about 560 miles** long, from the Munchkin landing to the far Country of the Quadlings, and you will walk every brick of it.
+
+<br>
+
+## ❦ &nbsp; What Lies Along the Road
+
+<table>
+<tr><td>📖</td><td><b>A storybook, not a step counter.</b> Each day is a page of the book, set in old type inside a border of sunflowers and vines. The border takes on the colour of whichever country you are walking through.</td></tr>
+<tr><td>🧱</td><td><b>The road of yellow brick.</b> Today's steps are laid down brick by brick, with the miles to the next waypoint counting down beneath them.</td></tr>
+<tr><td>🗺️</td><td><b>A map of the whole Land of Oz,</b> with Dorothy's journey inked across it as you go.</td></tr>
+<tr><td>📜</td><td><b>Thirty-four journal pages,</b> one for each waypoint, each with its own picture, newly written in the voice of the book.</td></tr>
+<tr><td>🗝️</td><td><b>Twelve keepsakes to find.</b> They wait as silhouettes in your collection until you walk far enough to earn them.</td></tr>
+<tr><td>📄</td><td><b>Pages that turn like paper,</b> curling at the corner as you go.</td></tr>
+<tr><td>🎙️</td><td><b>Read aloud.</b> Every page of the first chapter can be read to you by a narrator, over the wind in the fields or the hush of the forest.</td></tr>
+<tr><td>🔔</td><td><b>Small, kind notifications</b> when you reach a waypoint or finish a chapter. They never arrive in the night.</td></tr>
+</table>
+
+<br>
+
+## ❦ &nbsp; The Road, Chapter by Chapter
+
+| | Chapter | Where the road leads |
+|:-:|:--|:--|
+| 🟦 | **I. The Road of Yellow Brick** | From the Munchkin landing, through the Great Forest and the deadly poppy field, to the gates of the Emerald City |
+| 🟨 | **II. West to the Winkie Country** | Out by the western gate, over the rolling Winkie hills, to a castle you had better not linger in |
+| 🟩 | **III. Return to the Emerald City** | Back across the yellow fields, to the throne room once more and a balloon on the green |
+| 🟥 | **IV. Away to the South** | Past fighting trees and a country made of china, to Glinda's castle in the red land of the Quadlings |
+
+<div align="center"><sub>🟦 Munchkins &nbsp;·&nbsp; 🟩 the Emerald City &nbsp;·&nbsp; 🟨 Winkies &nbsp;·&nbsp; 🟥 Quadlings</sub></div>
+
+<br>
+
+## ❦ &nbsp; How to Set Out
+
+> *"The road to the City of Emeralds is paved with yellow brick," said the Witch, "so you cannot miss it."*
+
+1. **Fetch the book.** Open the [latest release](https://github.com/alpine-vortex/storybook-steps/releases/latest) on your phone and download the `.apk` file.
+2. **Open it.** Android will ask whether your browser may install apps. Say yes, just this once.
+3. **Let it count.** The app reads your steps from **Health Connect**. It is built into Android 14 and later; on Android 9 to 13, install *Health Connect* from the Play Store first. You also need something that writes steps into it, such as your phone's own step counter or your fitness app.
+4. **Choose your story, and walk.**
+
+### Keeping your shoes polished
+
+New editions appear on the [releases page](https://github.com/alpine-vortex/storybook-steps/releases). To be told about them, add this page to [Obtainium](https://github.com/ImranR98/Obtainium):
+
+```
+https://github.com/alpine-vortex/storybook-steps
+```
+
+<br>
+
+## ❦ &nbsp; What the Wizard Cannot See
+
+The app **has no permission to use the internet.** Your steps are read from Health Connect, kept on your phone, and go nowhere else. It asks for only three things:
+
+- 👣 &nbsp; **Your steps**, to move you along the road
+- 🌙 &nbsp; **Your steps in the background**, so your progress is waiting when you open the book
+- 🔔 &nbsp; **Notifications**, to tell you when you arrive somewhere
+
+If something goes wrong, *Settings → Share log* lets **you** choose to send a log to whoever gave you the app. Nothing is ever sent on its own.
+
+<br>
+
+## ❦ &nbsp; Of the Making of This Book
+
+- The story is ***The Wonderful Wizard of Oz*** by **L. Frank Baum**, first published in 1900, with pictures by **W. W. Denslow**. It is followed here, and nothing else: not the films, not the musicals.
+- The journal pages are written fresh, in the manner of the book.
+- The pictures are new, drawn in the manner of Denslow's plates.
+- The narrator's voice is synthetic.
+- This repository holds the finished app and nothing more. The workshop is elsewhere.
+
+<br>
+
+<div align="center">
+
+<sub>✦ &nbsp; ❦ &nbsp; ✦</sub>
+
+***So put on your silver shoes, and step out.***
+
+<sub>✦ &nbsp; ❦ &nbsp; ✦ &nbsp; ❦ &nbsp; ✦ &nbsp; ❦ &nbsp; ✦ &nbsp; ❦ &nbsp; ✦</sub>
+
+</div>

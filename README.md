@@ -49,6 +49,7 @@ The road is **about 280 miles** long, from the Munchkin landing to the far Count
 <tr><td>📄</td><td><b>Pages that turn like paper,</b> curling at the corner as you go.</td></tr>
 <tr><td>🎙️</td><td><b>Read aloud.</b> Every page of the first chapter can be read to you by a narrator, over the wind in the fields or the hush of the forest.</td></tr>
 <tr><td>🔔</td><td><b>Small, kind notifications</b> when you reach a waypoint or finish a chapter. They never arrive in the night.</td></tr>
+<tr><td>🧳</td><td><b>A journey you can carry.</b> Save it to a file, and open that file on a new phone to walk on from the same brick.</td></tr>
 </table>
 
 <br>
@@ -87,7 +88,7 @@ https://github.com/alpine-vortex/storybook-steps
 
 ## ❦ &nbsp; What the Wizard Cannot See
 
-The app **has no permission to use the internet.** Your steps are read from Health Connect, kept on your phone, and go nowhere else. It asks for only three things:
+The app **has no permission to use the internet.** Your steps are read from Health Connect and kept on your phone. If you save your journey to a file, that file goes where you put it and nowhere else. It asks for only three things:
 
 - 👣 &nbsp; **Your steps**, to move you along the road
 - 🌙 &nbsp; **Your steps in the background**, so your progress is waiting when you open the book

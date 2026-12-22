@@ -34,7 +34,7 @@
 
 Every step you take in this world carries Dorothy one step further in that one. Walk to the shop and she crosses a Munchkin cornfield. Walk the dog and she reaches the edge of the Great Forest. Have a lazy Sunday, and she waits patiently by the roadside, silver shoes and all, until you set out again.
 
-The road is **about 560 miles** long, from the Munchkin landing to the far Country of the Quadlings, and you will walk every brick of it.
+The road is **about 280 miles** long, from the Munchkin landing to the far Country of the Quadlings, and you will walk every brick of it.
 
 <br>
 

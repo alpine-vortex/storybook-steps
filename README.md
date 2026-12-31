@@ -88,13 +88,15 @@ https://github.com/alpine-vortex/storybook-steps
 
 ## ❦ &nbsp; What the Wizard Cannot See
 
-The app **has no permission to use the internet.** Your steps are read from Health Connect and kept on your phone. If you save your journey to a file, that file goes where you put it and nowhere else. It asks for only three things:
+Health Connect keeps count of your steps. Storybook Steps reads them to move you along the road. You may allow it to read them in the background and to tell you when you reach a new place.
 
-- 👣 &nbsp; **Your steps**, to move you along the road
-- 🌙 &nbsp; **Your steps in the background**, so your progress is waiting when you open the book
-- 🔔 &nbsp; **Notifications**, to tell you when you arrive somewhere
+**You can walk alone.** Sharing is off when you first open the book. If a friend gives you a private code, you can join their group in Settings. Keep your code to yourself.
 
-If something goes wrong, *Settings → Share log* lets **you** choose to send a log to whoever gave you the app. Nothing is ever sent on its own.
+**Walking with friends uses the internet.** The group can see your name, the story you’re walking, your place on its road and the keepsakes you’ve found, with the day you found each one. Your place gives a rough idea of how far you’ve walked. The app never sends your step counts or Health Connect records to the group server.
+
+The person who runs the group keeps those shared details on a home server. The connection passes through Cloudflare. Choose **Stop sharing** in Settings to remove your place and keepsakes from the live server. If you’re offline, friends may still see your last place until the book can reach the server again.
+
+Saved journeys and logs can contain step counts. You choose where to put a saved journey and who gets a log through *Settings → Share log*.
 
 <br>
 

@@ -96,6 +96,8 @@ Health Connect keeps count of your steps. Storybook Steps reads them to move you
 
 The person who runs the group keeps those shared details on a home server. The connection passes through Cloudflare. Choose **Stop sharing** in Settings to remove your place and keepsakes from the live server. If you’re offline, friends may still see your last place until the book can reach the server again.
 
+Nightly backups can still contain your place and keepsakes after you stop sharing. The group operator keeps twelve monthly backups and a yearly copy, so those details may remain for a year or longer.
+
 Saved journeys and logs can contain step counts. You choose where to put a saved journey and who gets a log through *Settings → Share log*.
 
 <br>

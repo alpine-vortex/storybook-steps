@@ -4,8 +4,11 @@
 
 <h1>𝔖𝔱𝔬𝔯𝔶𝔟𝔬𝔬𝔨 𝔖𝔱𝔢𝔭𝔰</h1>
 
-<i>being a true & faithful account of</i><br>
+<i>being true & faithful accounts of</i><br>
 <b>THE WONDERFUL WIZARD OF OZ</b><br>
+<b>THE ODYSSEY</b><br>
+<b>THE SNOW QUEEN</b><br>
+<b>AROUND THE WORLD IN EIGHTY DAYS</b><br>
 <i>as walked, one step at a time, by your own two feet</i>
 
 <br>
@@ -36,25 +39,38 @@ Every step you take in this world carries Dorothy one step further in that one. 
 
 The road is **about 280 miles** long, from the Munchkin landing to the far Country of the Quadlings, and you will walk every brick of it.
 
+Three more books now stand on the shelf beside it. You can change stories whenever you like, and each one keeps your place.
+
 <br>
 
-## ❦ &nbsp; What Lies Along the Road
+## ❦ &nbsp; The Books on the Shelf
+
+| Book | The walk | Where it goes |
+|:--|:-:|:--|
+| **The Wonderful Wizard of Oz** | 280 miles | From the Munchkin landing to Glinda's castle |
+| **The Odyssey** | 200 miles | By black ship from the ruins of Troy to the cave of the Cyclops. The rest of the voyage home is still to come |
+| **The Snow Queen** | 240 miles | With Gerda, from a garden on the roof to a palace of ice, in search of Kay |
+| **Around the World in Eighty Days** | 260 miles | Out of the Reform Club and round the globe by rail, steamer, elephant and sledge |
+
+<br>
+
+## ❦ &nbsp; What Lies Along the Roads
 
 <table>
-<tr><td>📖</td><td><b>A storybook, not a step counter.</b> Each day is a page of the book, set in old type inside a border of sunflowers and vines. The border takes on the colour of whichever country you are walking through.</td></tr>
-<tr><td>🧱</td><td><b>The road of yellow brick.</b> Today's steps are laid down brick by brick, with the miles to the next waypoint counting down beneath them.</td></tr>
-<tr><td>🗺️</td><td><b>A map of the whole Land of Oz,</b> with Dorothy's journey inked across it as you go.</td></tr>
-<tr><td>📜</td><td><b>Thirty-four journal pages,</b> one for each waypoint, each with its own picture, newly written in the voice of the book.</td></tr>
-<tr><td>🗝️</td><td><b>Twelve keepsakes to find.</b> They wait as silhouettes in your collection until you walk far enough to earn them.</td></tr>
-<tr><td>📄</td><td><b>Pages that turn like paper,</b> curling at the corner as you go.</td></tr>
-<tr><td>🎙️</td><td><b>Read aloud.</b> Every page of the first chapter can be read to you by a narrator, over the wind in the fields or the hush of the forest.</td></tr>
+<tr><td>📖</td><td><b>A storybook, not a step counter.</b> Every book has a look of its own. Oz is set in old type inside a border of sunflowers and vines. The Odyssey is painted on Greek clay. The Snow Queen is seen through a frosted window with a hole melted in the ice, and Mr. Fogg's pocket watch moves only when you walk.</td></tr>
+<tr><td>🧱</td><td><b>The road ahead.</b> Today's steps move you along, by yellow brick, ship, sledge or train, with the miles to the next place counting down.</td></tr>
+<tr><td>🗺️</td><td><b>Maps for every book,</b> with your journey drawn across them as you go.</td></tr>
+<tr><td>📜</td><td><b>More than a hundred journal pages,</b> one for each place you reach, each with its own picture, newly written in the voice of its book.</td></tr>
+<tr><td>🗝️</td><td><b>Thirty-nine keepsakes to find.</b> They stay hidden in your collection until you walk far enough to earn them.</td></tr>
+<tr><td>📄</td><td><b>Pages that turn like paper</b> in Oz, curling at the corner as you go.</td></tr>
+<tr><td>🎙️</td><td><b>Read aloud.</b> Every page of every book can be read to you. Each book has a narrator of its own, over sounds from the places you pass.</td></tr>
 <tr><td>🔔</td><td><b>Small, kind notifications</b> when you reach a waypoint or finish a chapter. They never arrive in the night.</td></tr>
 <tr><td>🧳</td><td><b>A journey you can carry.</b> Save it to a file, and open that file on a new phone to walk on from the same brick.</td></tr>
 </table>
 
 <br>
 
-## ❦ &nbsp; The Road, Chapter by Chapter
+## ❦ &nbsp; The Road to Oz, Chapter by Chapter
 
 | | Chapter | Where the road leads |
 |:-:|:--|:--|
@@ -105,9 +121,12 @@ Saved journeys and logs can contain step counts. You choose where to put a saved
 ## ❦ &nbsp; Of the Making of This Book
 
 - The story is ***The Wonderful Wizard of Oz*** by **L. Frank Baum**, first published in 1900, with pictures by **W. W. Denslow**. It is followed here, and nothing else: not the films, not the musicals.
-- The journal pages are written fresh, in the manner of the book.
-- The pictures are new, drawn in the manner of Denslow's plates.
-- The narrator's voice is synthetic.
+- ***The Odyssey*** follows the 1879 translation by **S. H. Butcher and A. Lang**.
+- ***The Snow Queen*** is by **Hans Christian Andersen**, in the 1900 translation by **H. L. Brækstad**.
+- ***Around the World in Eighty Days*** is by **Jules Verne**, translated by **George Makepeace Towle**.
+- The journal pages are written fresh, in the manner of each book.
+- The pictures are new, made for this app. Those for Oz follow the manner of Denslow's plates.
+- The narrators' voices are synthetic.
 - This repository holds the finished app and nothing more. The workshop is elsewhere.
 
 <br>
